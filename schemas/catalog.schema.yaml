@@ -1,0 +1,27 @@
+version: 1
+required_fields:
+  root:
+    - version
+    - repository
+    - status
+    - skills
+    - skillsets
+  skill:
+    - id
+    - name
+    - path
+    - capability
+    - distribution_scope
+    - status
+  skillset:
+    - id
+    - name
+    - path
+    - status
+    - members
+allowed_status:
+  - draft
+  - reviewed
+  - published
+allowed_distribution_scope:
+  - public

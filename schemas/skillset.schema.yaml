@@ -1,0 +1,36 @@
+version: 1
+required_fields:
+  root:
+    - id
+    - name
+    - status
+    - purpose
+    - members
+    - relationships
+    - usage_patterns
+  member:
+    - id
+    - role
+    - path
+  relationship:
+    - from
+    - to
+    - type
+    - description
+  usage_pattern:
+    - id
+    - lead
+    - sequence
+    - outcome
+allowed_status:
+  - draft
+  - reviewed
+  - published
+allowed_relationship_types:
+  - candidate_pool_to_group_review
+  - external_signal_to_skill_opportunity
+  - suite_gap_to_market_question
+  - delegates_to
+  - informs
+  - complements
+  - sequences_after

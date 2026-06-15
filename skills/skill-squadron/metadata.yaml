@@ -1,0 +1,15 @@
+id: skill-squadron
+name: Skill Squadron
+status: draft
+capability: skillset_orchestration
+distribution_scope: public
+skillsets:
+  - capability-evolution-suite
+inputs:
+  - catalog.yaml
+  - skillsets/*.yaml
+outputs:
+  - relation_graph
+  - skill_groups
+  - cross_skill_impact_analysis
+  - squadron_report

@@ -1,0 +1,37 @@
+version: 1
+repository: Idea-Maglev/skills-shared
+status: draft
+skills:
+  - id: skill-scout
+    name: Skill Scout
+    path: skills/skill-scout
+    capability: skill_discovery_and_adaptation
+    distribution_scope: public
+    status: draft
+    skillsets:
+      - capability-evolution-suite
+  - id: skill-squadron
+    name: Skill Squadron
+    path: skills/skill-squadron
+    capability: skillset_orchestration
+    distribution_scope: public
+    status: draft
+    skillsets:
+      - capability-evolution-suite
+  - id: competitive-analysis
+    name: Competitive Analysis
+    path: skills/competitive-analysis
+    capability: product_research
+    distribution_scope: public
+    status: draft
+    skillsets:
+      - capability-evolution-suite
+skillsets:
+  - id: capability-evolution-suite
+    name: Capability Evolution Suite
+    path: skillsets/capability-evolution-suite.yaml
+    status: draft
+    members:
+      - skill-scout
+      - skill-squadron
+      - competitive-analysis

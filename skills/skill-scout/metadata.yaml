@@ -1,0 +1,15 @@
+id: skill-scout
+name: Skill Scout
+status: draft
+capability: skill_discovery_and_adaptation
+distribution_scope: public
+skillsets:
+  - capability-evolution-suite
+inputs:
+  - natural_language_need
+  - existing_skill_catalog
+outputs:
+  - search_intent
+  - candidate_evaluation
+  - adaptation_spec
+  - registration_entry

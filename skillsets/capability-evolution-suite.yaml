@@ -1,0 +1,55 @@
+id: capability-evolution-suite
+name: Capability Evolution Suite
+status: draft
+purpose: >
+  Coordinate skills that help discover, evaluate, group, and improve reusable
+  capability objects.
+members:
+  - id: skill-scout
+    role: discovery_lead
+    path: ../skills/skill-scout
+  - id: skill-squadron
+    role: orchestration_lead
+    path: ../skills/skill-squadron
+  - id: competitive-analysis
+    role: market_research_support
+    path: ../skills/competitive-analysis
+relationships:
+  - from: skill-scout
+    to: skill-squadron
+    type: candidate_pool_to_group_review
+    description: >
+      Skill Scout identifies or drafts candidate skills. Skill Squadron groups
+      related candidates and reviews how the set behaves as a system.
+  - from: competitive-analysis
+    to: skill-scout
+    type: external_signal_to_skill_opportunity
+    description: >
+      Competitive Analysis can surface product patterns and capability gaps that
+      become inputs for Skill Scout.
+  - from: skill-squadron
+    to: competitive-analysis
+    type: suite_gap_to_market_question
+    description: >
+      Skill Squadron can identify missing roles in a skill group and ask
+      Competitive Analysis to compare external approaches.
+usage_patterns:
+  - id: discover_then_group
+    lead: skill-scout
+    sequence:
+      - skill-scout
+      - skill-squadron
+    outcome: candidate skills are evaluated as a coordinated capability set
+  - id: research_then_adapt
+    lead: competitive-analysis
+    sequence:
+      - competitive-analysis
+      - skill-scout
+      - skill-squadron
+    outcome: market evidence informs new or improved skill packages
+quality_notes:
+  recommended_checks:
+    - each skill has a clear trigger and boundary
+    - relationship edges have actionable handoff meaning
+    - examples are reusable outside one conversation
+    - metadata uses stable skill IDs and paths

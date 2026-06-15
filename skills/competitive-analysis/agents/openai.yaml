@@ -1,0 +1,4 @@
+interface:
+  display_name: Competitive Analysis
+  short_description: Evidence-based product observation from text, folders, or both.
+  default_prompt: Use $competitive-analysis to run a product observation. Prefer folder evidence when a folder is available, and clearly separate facts from inference.
