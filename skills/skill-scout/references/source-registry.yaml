@@ -1,0 +1,17 @@
+version: 1
+sources:
+  - name: openai-codex-skills
+    url: https://developers.openai.com/codex/skills
+    type: documentation
+    priority: high
+    description: OpenAI documentation for agent skills and skill package structure.
+  - name: anthropic-skills
+    url: https://github.com/anthropics/skills
+    type: repository
+    priority: high
+    description: Public examples and specification for agent skill packages.
+  - name: awesome-agent-skills
+    url: https://github.com/VoltAgent/awesome-agent-skills
+    type: curated_repository
+    priority: medium
+    description: Curated list of public agent skills and related resources.

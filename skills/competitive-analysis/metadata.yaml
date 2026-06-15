@@ -1,0 +1,14 @@
+id: competitive-analysis
+name: Competitive Analysis
+status: draft
+capability: product_research
+distribution_scope: public
+skillsets:
+  - capability-evolution-suite
+inputs:
+  - natural_language
+  - folder
+outputs:
+  - observation_report
+  - insight_records
+  - new_comparison_targets

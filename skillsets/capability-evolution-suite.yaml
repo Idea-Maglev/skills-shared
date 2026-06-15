@@ -1,0 +1,45 @@
+id: capability-evolution-suite
+name: Capability Evolution Suite
+description: A coordinated skillset for discovering, adapting, grouping, and improving agent skills with evidence-based research support.
+status: draft
+members:
+  - id: skill-scout
+    role: discover_and_adapt
+    path: skills/skill-scout
+  - id: skill-squadron
+    role: orchestrate_groups_and_impact
+    path: skills/skill-squadron
+  - id: competitive-analysis
+    role: research_and_external_comparison
+    path: skills/competitive-analysis
+relations:
+  - source: skill-squadron
+    target: skill-scout
+    type: delegates_to
+    description: Skill Squadron delegates single-skill patrol and external search work to Skill Scout.
+  - source: skill-scout
+    target: competitive-analysis
+    type: informs
+    description: Skill Scout can use product research patterns when evaluating external capability sources.
+  - source: competitive-analysis
+    target: skill-scout
+    type: complements
+    description: Competitive Analysis provides evidence templates that improve Scout evaluation quality.
+execution_patterns:
+  discovery:
+    lead: skill-scout
+    support:
+      - competitive-analysis
+  grouped_review:
+    lead: skill-squadron
+    support:
+      - skill-scout
+      - competitive-analysis
+public_boundaries:
+  excludes:
+    - private workspace paths
+    - private catalog contents
+    - internal repository aliases
+    - credentials and package registry configuration
+    - company-specific workflow assumptions
+  public_catalog_source: catalog.yaml

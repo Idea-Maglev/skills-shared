@@ -1,0 +1,23 @@
+version: 1
+required_fields:
+  root:
+    - id
+    - name
+    - description
+    - members
+    - relations
+    - public_boundaries
+  member:
+    - id
+    - role
+    - path
+  relation:
+    - source
+    - target
+    - type
+    - description
+allowed_relation_types:
+  - delegates_to
+  - informs
+  - complements
+  - sequences_after
