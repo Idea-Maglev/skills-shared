@@ -26,6 +26,13 @@ skills:
     status: draft
     skillsets:
       - capability-evolution-suite
+  - id: figma-to-ascii
+    name: Figma to ASCII
+    path: skills/figma-to-ascii
+    capability: design_translation
+    distribution_scope: public
+    status: draft
+    skillsets: []
 skillsets:
   - id: capability-evolution-suite
     name: Capability Evolution Suite
