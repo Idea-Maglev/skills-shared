@@ -3,33 +3,20 @@ required_fields:
   root:
     - id
     - name
-    - status
-    - purpose
+    - description
     - members
-    - relationships
-    - usage_patterns
+    - relations
+    - public_boundaries
   member:
     - id
     - role
     - path
-  relationship:
-    - from
-    - to
+  relation:
+    - source
+    - target
     - type
     - description
-  usage_pattern:
-    - id
-    - lead
-    - sequence
-    - outcome
-allowed_status:
-  - draft
-  - reviewed
-  - published
-allowed_relationship_types:
-  - candidate_pool_to_group_review
-  - external_signal_to_skill_opportunity
-  - suite_gap_to_market_question
+allowed_relation_types:
   - delegates_to
   - informs
   - complements

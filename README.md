@@ -1,24 +1,24 @@
 # Skills Shared
 
-Skills Shared is a public collection of portable agent skills and skillsets. It is designed for people who want reusable capability modules that can be read, adapted, and composed across agent workflows.
+Public, portable agent skills curated from the Maglev operating system.
 
-The repository starts with a small capability-evolution suite and will grow over time as the skill model, metadata, documentation, and usage patterns mature.
+This repository is not a mirror of a private `.agents/skills` tree. Each skill here is rewritten as a public artifact with stable paths, public-facing assumptions, and explicit boundaries. The repository also includes `skillsets/` so related skills can be distributed as coordinated groups rather than isolated folders.
 
 ## What is included
 
 | Path | Purpose |
 |:---|:---|
-| `skills/` | Self-contained skill packages. |
+| `skills/` | Self-contained public skill packages. |
 | `skillsets/` | Coordinated groups that describe how skills work together. |
-| `catalog.yaml` | Index for skills and skillsets in this repository. |
-| `schemas/` | Lightweight contracts for catalog and skillset metadata. |
-| `docs/` | Design notes for skill authors and users. |
+| `catalog.yaml` | Public index for skills and skillsets. |
+| `schemas/` | Lightweight contracts for the catalog and skillset files. |
+| `docs/` | Design principles and public sanitization rules. |
 
 ## First skillset
 
 `capability-evolution-suite` is the first coordinated set in this repository. It combines:
 
-- `skill-scout` for discovering, evaluating, and adapting capability objects.
+- `skill-scout` for discovering and adapting capability objects.
 - `skill-squadron` for grouping related skills and analyzing cross-skill impact.
 - `competitive-analysis` for evidence-based product and ecosystem research.
 
@@ -28,6 +28,13 @@ Start with `catalog.yaml` to see the available skills and skillsets. Then open a
 
 Use `skillsets/` when you want to understand how multiple skills should cooperate rather than treating each skill as an isolated folder.
 
-## Status
+## Boundaries
 
-This repository is an early public draft. Expect the skill package shape, catalog fields, and skillset conventions to evolve as more skills are added and used in real workflows.
+Public artifacts in this repository must not include private workspace paths, internal repository names, private catalog contents, company-specific workflow assumptions, credentials, or package publishing claims that have not been verified.
+
+Run local checks with:
+
+```bash
+node scripts/check-public-boundary.mjs
+node scripts/validate-catalog.mjs
+```
