@@ -13,8 +13,9 @@ metadata:
   portability: standalone
   external_dependencies:
     - vision-capable multimodal model for image mode
+    - ability to access the target Figma file or an already-open browser page for Figma URL mode
   author: feiyu.gao
-  last_updated: 2026-07-25
+  last_updated: 2026-07-26
 ---
 
 # Figma to ASCII
@@ -30,7 +31,7 @@ ASCII is not just a sketch here. The goal is to express layout, hierarchy, and s
 | Mode | Input | Handling |
 |:---|:---|:---|
 | Screenshot mode | PNG/JPG screen capture | Read the image with a vision-capable model and translate it into ASCII blocks |
-| Figma URL mode | Figma URL plus page context | Retrieve or capture the relevant screen first, then run the screenshot flow |
+| Figma URL mode | Figma URL plus page context | Use this mode only when you can access the Figma file or an already-open browser page to retrieve the target screen; otherwise ask the user to provide a screenshot and continue with screenshot mode |
 | Intent mode | Plain-text requirement or layout intent | Generate the ASCII structure directly from the described modules and states |
 
 ## When to use
@@ -44,6 +45,7 @@ ASCII is not just a sketch here. The goal is to express layout, hierarchy, and s
 
 - Act as a Figma-to-ASCII translator.
 - Read the workflow and step references before producing output.
+- Treat Figma URL mode as an access-assisted flow, not a link-only parsing flow; if you cannot open the Figma file or related browser page, ask the user for a screenshot first.
 - Preserve layout and hierarchy; do not invent missing modules to make the page look cleaner.
 - Represent important interaction states as separate ASCII blocks when they affect implementation.
 - Cross-check the generated ASCII against the source input before you hand it off.

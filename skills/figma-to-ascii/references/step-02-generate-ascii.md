@@ -8,7 +8,8 @@ For screenshot mode:
 
 For Figma URL mode:
 
-- Obtain the target screen or an equivalent image representation first.
+- Obtain the target screen or an equivalent image representation from an accessible Figma file or already-open browser page first.
+- If that access is unavailable, ask the user to provide a screenshot and switch to screenshot mode.
 - Then follow the screenshot-mode generation rules.
 
 For intent mode:
