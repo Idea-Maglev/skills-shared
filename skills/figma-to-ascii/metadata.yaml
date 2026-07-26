@@ -1,0 +1,18 @@
+id: figma-to-ascii
+name: Figma to ASCII
+version: "0.1.0"
+author: feiyu.gao
+license: MIT
+distribution_scope: public
+portability: standalone
+capability: design_translation
+external_dependencies:
+  - vision_capable_multimodal_model_for_image_mode
+inputs:
+  - design_screenshot
+  - figma_url_with_page_context
+  - product_requirement_intent
+outputs:
+  - ascii_layout
+  - interaction_state_blocks
+  - implementation_ready_layout_spec
